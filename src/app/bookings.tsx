@@ -68,7 +68,7 @@ export default function BookingsScreen() {
         <Text style={styles.label}>Phone</Text>
         <TextInput
           style={styles.input}
-          placeholder="+998 90 123 45 67"
+          placeholder="Enter your phone number"
           keyboardType="phone-pad"
           value={phone}
           onChangeText={setPhone}
