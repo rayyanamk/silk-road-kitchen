@@ -1,4 +1,4 @@
-@'
+$code = @'
 import { useState } from 'react';
 import {
   View,
@@ -228,4 +228,5 @@ const styles = StyleSheet.create({
   },
   cancelBtnText: { fontSize: 13, fontWeight: '700', color: '#C85A32' },
 });
-'@ | Set-Content src\app\bookings.tsx -Encoding UTF8
+'@
+[System.IO.File]::WriteAllText("$PWD\src\app\bookings.tsx", $code, [System.Text.UTF8Encoding]::new($false))
