@@ -1,4 +1,4 @@
-Set-Content src\app\bookings.tsx -Encoding UTF8 -Value @'
+@'
 import { useState } from 'react';
 import {
   View,
@@ -104,7 +104,7 @@ export default function BookingsScreen() {
             style={styles.counterBtn}
             onPress={() => setGuests((g) => Math.max(1, g - 1))}
           >
-            <Text style={styles.counterText}>−</Text>
+            <Text style={styles.counterText}>-</Text>
           </TouchableOpacity>
           <Text style={styles.guestCount}>{guests}</Text>
           <TouchableOpacity
@@ -228,4 +228,4 @@ const styles = StyleSheet.create({
   },
   cancelBtnText: { fontSize: 13, fontWeight: '700', color: '#C85A32' },
 });
-'@
+'@ | Set-Content src\app\bookings.tsx -Encoding UTF8
